@@ -1,13 +1,14 @@
-
 /*
 export const config = {
   apiUrl: "https://api.assessorperu.com/api",
 };
 */
 
+const url = process.env.NEXT_PUBLIC_API_URL;
+
 export const config = {
-  apiUrl: "http://localhost:4000/api",
-}
+  apiUrl: url,
+};
 
 /*
 export const config = {
